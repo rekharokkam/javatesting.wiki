@@ -1,3 +1,3 @@
 * [Home Page](Home)
 * **Quick-links**
-*     [Second-page](second-page)
+*     [Second page](second-page)
